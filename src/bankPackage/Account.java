@@ -18,6 +18,7 @@ public class Account {
 
     public void deposit (int amount){
         if(amount>0) balance = balance + amount ;
+        else throw new IllegalArgumentException("invalid amount");
 
 
     }
