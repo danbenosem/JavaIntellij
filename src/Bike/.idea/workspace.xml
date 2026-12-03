@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a9bf7999-f248-47e1-a424-212fbfd9e346" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FG7LmNYCQGsFltHVMUyfEP3DxZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.BikeTest.executor": "Run",
+    "JUnit.BikeTest.testForIncline.executor": "Run",
+    "JUnit.BikeTest.testThatBikeCanAccelerateInGearOne.executor": "Run",
+    "JUnit.BikeTest.testThatBikeCanAccelerateInGearTwo.executor": "Run",
+    "JUnit.BikeTest.testThatBikeCanBeTurnedOff.executor": "Run",
+    "JUnit.BikeTest.testThatBikeCanBeTurnedOn.executor": "Run",
+    "JUnit.BikeTest.testThatBikeCanDecelerateInGearOne.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatItCanAdd__variables_In_array.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatItCanCollect_indepdendent_variables_In_array.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatItCanGetTheArray_Containing_ProductOfTwoDistinctVaribles.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatItCanGetThe__TotalVariables_In_array.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatItGives_the_correctSize_of_The_indepdendent_variables_array.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatIt_can_Sqaure_theFirstVariable.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatIt_can_multiply_twoVariables.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testThatItcanGetTheSqaureOf_Independent_Variables.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testToGetTheSlopeOfTheDataPoints.executor": "Run",
+    "JUnit.LinearRegressionCalculatorTest.testToGetTheY_Intercept.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "true",
+    "Repository.Attach.JavaDocs": "true",
+    "Repository.Attach.Sources": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/gamp/Documents/Task oop and dsa",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/gamp/Documents/Bike/src/Main.java",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="bikeApp" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="LinearRegressionCalculatorTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Task dsa/oop" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="linearRegression.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="linearRegression" />
+      <option name="MAIN_CLASS_NAME" value="linearRegression.LinearRegressionCalculatorTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LinearRegressionCalculatorTest.testThatItCanGetTheArray_Containing_ProductOfTwoDistinctVaribles" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Task dsa/oop" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="linearRegression.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="linearRegression" />
+      <option name="MAIN_CLASS_NAME" value="linearRegression.LinearRegressionCalculatorTest" />
+      <option name="METHOD_NAME" value="testThatItCanGetTheArray_Containing_ProductOfTwoDistinctVaribles" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LinearRegressionCalculatorTest.testThatItcanGetTheSqaureOf_Independent_Variables" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Task dsa/oop" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="linearRegression.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="linearRegression" />
+      <option name="MAIN_CLASS_NAME" value="linearRegression.LinearRegressionCalculatorTest" />
+      <option name="METHOD_NAME" value="testThatItcanGetTheSqaureOf_Independent_Variables" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LinearRegressionCalculatorTest.testToGetTheSlopeOfTheDataPoints" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Task dsa/oop" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="linearRegression.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="linearRegression" />
+      <option name="MAIN_CLASS_NAME" value="linearRegression.LinearRegressionCalculatorTest" />
+      <option name="METHOD_NAME" value="testToGetTheSlopeOfTheDataPoints" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LinearRegressionCalculatorTest.testToGetTheY_Intercept" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Task dsa/oop" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="linearRegression.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="linearRegression" />
+      <option name="MAIN_CLASS_NAME" value="linearRegression.LinearRegressionCalculatorTest" />
+      <option name="METHOD_NAME" value="testToGetTheY_Intercept" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.LinearRegressionCalculatorTest" />
+        <item itemvalue="JUnit.LinearRegressionCalculatorTest.testToGetTheY_Intercept" />
+        <item itemvalue="JUnit.LinearRegressionCalculatorTest.testToGetTheSlopeOfTheDataPoints" />
+        <item itemvalue="JUnit.LinearRegressionCalculatorTest.testThatItcanGetTheSqaureOf_Independent_Variables" />
+        <item itemvalue="JUnit.LinearRegressionCalculatorTest.testThatItCanGetTheArray_Containing_ProductOfTwoDistinctVaribles" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a9bf7999-f248-47e1-a424-212fbfd9e346" name="Changes" comment="" />
+      <created>1781689501493</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781689501493</updated>
+      <workItem from="1781689504911" duration="1524000" />
+      <workItem from="1781713760570" duration="1558000" />
+      <workItem from="1781744528517" duration="5976000" />
+      <workItem from="1781853484339" duration="5971000" />
+      <workItem from="1781875833008" duration="279000" />
+      <workItem from="1781887934861" duration="1453000" />
+      <workItem from="1781964031412" duration="30325000" />
+      <workItem from="1782068209335" duration="663000" />
+      <workItem from="1782068958593" duration="152000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/test/bikeApp/BikeTest.java</url>
+          <line>38</line>
+          <properties class="bikeApp.BikeTest">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/test/bikeApp/BikeTest.java</url>
+          <line>68</line>
+          <properties class="bikeApp.BikeTest">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
