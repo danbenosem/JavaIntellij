@@ -2,50 +2,60 @@ package queuePackage;
 
 public class Queue {
 
-
-    private int [] array;
+    private int[] array;
     private int size;
-    private int topPointer;
+    private int currentPointer;
 
-    public Queue (int size){
-        this.size=size;
-        array=new int[size];
-    }
-
-    public boolean isEmpty(){
-        return topPointer==0;
-    }
-
-    public boolean isFull(){
-        return topPointer==size;
-    }
-
-    public void push(int element){
-        array[topPointer]=element;
-        topPointer++;
-
-
-    }
-
-    public void remove(){
-
-        int removed_element= array[0];
-
-        for(int index=0; index<topPointer-1; index++){
-            array[index]=array[index+1];
+    public Queue(int size) {
+        if (size < 1) {
+            throw new IllegalArgumentException("Queue size must be at least 1");
         }
 
-        topPointer--;
-
-
+        this.size = size;
+        array = new int[size];
+        currentPointer = 0;
     }
 
-
-    public int getCurrentPointer(){
-        return topPointer;
+    public boolean isEmpty() {
+        return currentPointer == 0;
     }
 
+    public boolean isFull() {
+        return currentPointer == size;
+    }
 
+    public void push(int element) {
+        if (isFull()) {
+            throw new IllegalStateException("Queue is full");
+        }
 
+        array[currentPointer] = element;
+        currentPointer++;
+    }
 
+    public int remove() {
+        if (isEmpty()) {
+            throw new IllegalStateException("Queue is empty");
+        }
+
+        int removedElement = array[0];
+        for (int index = 0; index < currentPointer - 1; index++) {
+            array[index] = array[index + 1];
+        }
+
+        currentPointer--;
+        return removedElement;
+    }
+
+    public int peek() {
+        if (isEmpty()) {
+            throw new IllegalStateException("Queue is empty");
+        }
+
+        return array[0];
+    }
+
+    public int getCurrentPointer() {
+        return currentPointer;
+    }
 }

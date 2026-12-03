@@ -24,6 +24,10 @@ public class Account {
     }
 
     public void withdraw (int amount,String pin){
+        if (amount < 0) {
+            throw new IllegalArgumentException("invalid amount");
+        }
+
         boolean isValidate = validate_pin(pin);
         if (isValidate && balance>=amount) balance = balance - amount ;
 
@@ -32,7 +36,7 @@ public class Account {
     }
 
     public boolean validate_pin(String userInput){
-        return pin == userInput;
+        return pin.equals(userInput);
 
     }
 

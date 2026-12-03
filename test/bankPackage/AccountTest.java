@@ -4,6 +4,8 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class AccountTest {
 
@@ -30,10 +32,8 @@ public class AccountTest {
       }
        @Test
 
-    public void testThatDeposit_is_minus_50_balanceIsZero(){
-
-
-        account.deposit(-50);
+    public void testThatNegativeDepositThrowsExceptionAndBalanceStaysZero(){
+        assertThrows(IllegalArgumentException.class, () -> account.deposit(-50));
         assertEquals(0,account.getBalance());
 
     }
@@ -58,6 +58,19 @@ public class AccountTest {
 
         assertEquals(300,account.getBalance());
 
+    }
+
+    @Test
+    public void testPinUsesTextInsteadOfStringObjectIdentity(){
+        assertTrue(account.validate_pin(new String("1234")));
+    }
+
+    @Test
+    public void testNegativeWithdrawalThrowsException(){
+        account.deposit(100);
+
+        assertThrows(IllegalArgumentException.class, () -> account.withdraw(-50, "1234"));
+        assertEquals(100, account.getBalance());
     }
 
 

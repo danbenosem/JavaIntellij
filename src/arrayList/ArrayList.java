@@ -6,6 +6,10 @@ public class ArrayList {
     private int count;
 
     public ArrayList(int size) {
+        if (size < 0) {
+            throw new IllegalArgumentException("ArrayList size cannot be negative");
+        }
+
         array = new int[size];
         count = 0;
     }
@@ -61,7 +65,12 @@ public class ArrayList {
     }
 
     private void resize() {
-        int[] newArray = new int[array.length * 2];
+        int newSize = array.length * 2;
+        if (newSize == 0) {
+            newSize = 1;
+        }
+
+        int[] newArray = new int[newSize];
 
         for (int index = 0; index < count; index++) {
             newArray[index] = array[index];

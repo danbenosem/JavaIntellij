@@ -102,4 +102,14 @@ public class ArrayListTest {
 
         assertThrows(RuntimeException.class, () -> list.remove(0));
     }
+
+    @Test
+    public void testAddToListWithZeroCapacity() {
+        ArrayList list = new ArrayList(0);
+
+        list.addElement(12);
+
+        assertEquals(1, list.size());
+        assertEquals(12, list.getElement(0));
+    }
 }
